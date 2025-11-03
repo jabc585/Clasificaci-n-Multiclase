@@ -10,7 +10,7 @@ httptools==0.7.1
 idna==3.11
 joblib==1.5.2
 numpy==2.3.4
-nvidia-nccl-cu12==2.28.3
+# nvidia-nccl-cu12==2.28.3  # GPU-only; comment out for CPU/Windows setups
 pydantic==2.12.2
 pydantic_core==2.41.4
 python-dotenv==1.1.1
